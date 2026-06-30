@@ -1,0 +1,6 @@
+{
+  "name": "로우 데이터 통합 집계 및 목표 관리 도구",
+  "description": "엑셀 로우 데이터를 업로드하여 중복을 제거한 참여 실인원을 계산하고 목표 대비 실적을 자동으로 집계 및 분석하는 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
